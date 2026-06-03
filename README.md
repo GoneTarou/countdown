@@ -5,6 +5,7 @@
 ## URL
 
 https://countdown-o6jy.onrender.com/
+(デプロイから１週間後にスリープ防止を解除するため起動に時間がかかります)
 
 ---
 
